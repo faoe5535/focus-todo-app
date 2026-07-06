@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create New Task</title>
+  <link rel="stylesheet" href="task.css">
+</head>
+<body>
+
+<div class="task-page">
+
+  <header>
+    <a href="../dashboard/dashboard.html" class="back">←</a>
+    <div>
+      <p>New task</p>
+      <h1>Create New Task</h1>
+    </div>
+  </header>
+
+  <form id="taskForm">
+
+    <section class="card">
+      <label>Task Title</label>
+      <input type="text" id="title" value="Medikamente kaufen" required>
+
+      <label>Description</label>
+      <textarea id="description">für Kopfschmerzen</textarea>
+    </section>
+
+    <section class="card row">
+      <div>
+        <label>Due Date</label>
+        <input type="text" id="date" value="15 . 06 . 2026">
+      </div>
+
+      <div>
+        <label>Time</label>
+        <input type="text" id="time" value="12 : 30">
+      </div>
+    </section>
+
+    <section class="card">
+      <label>Priority</label>
+      <div class="options">
+        <button type="button" class="option">🔥<br>High Priority</button>
+        <button type="button" class="option selected-light">⭐<br>Important</button>
+        <button type="button" class="option">⚑<br>Routine</button>
+      </div>
+    </section>
+
+    <section class="card">
+      <label>Category</label>
+      <div class="options">
+        <button type="button" class="option">💼<br>Work</button>
+        <button type="button" class="option">📖<br>Study</button>
+        <button type="button" class="option">👤<br>Personal</button>
+        <button type="button" class="option selected">♡<br>Health</button>
+      </div>
+    </section>
+
+    <section class="card notes">
+      📝 Add notes
+    </section>
+
+    <button class="save" type="submit">Save Task</button>
+
+  </form>
+</div>
+
+<script src="task.js"></script>
+</body>
+</html>
